@@ -20,6 +20,8 @@ jobs:
       - uses: actions/checkout@v4
 
       - uses: typst-community/setup-typst@v4
+        with:
+          typst-version: 0.15.1
 
       - run: typst compile cv.typ cv.pdf
 
