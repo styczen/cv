@@ -1,5 +1,7 @@
 # CV
 
+Install [Typst](https://github.com/typst/typst/releases) release.
+
 Build:
 
 ```bash
