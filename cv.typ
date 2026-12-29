@@ -2,7 +2,7 @@
 
 #set page(
   paper: "a4",
-  margin: (top: 1cm, bottom: 1cm, left: 1.5cm, right: 1.5cm),
+  margin: (top: 1cm, bottom: 2cm, left: 1.5cm, right: 1.5cm),
   footer: align(center)[
     #text(size: 5.5pt, style: "italic")[
       I agree to the processing of personal data provided in this document for realising the recruitment process pursuant to the Personal Data Protection Act of 10 May 2018 (Journal of Laws 2018, item 1000) and in agreement with Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation).\
@@ -55,11 +55,11 @@ Senior Software Engineer with 8+ years of experience in robotics, simulation and
 
   #text(size: 9pt)[
     #stack(dir: ttb, spacing: 0.4em)[
-      #block[#text(weight: "bold")[Phone:] #linebreak() +48 665 977 950]
-      #block[#text(weight: "bold")[Email:] #linebreak() styczen.bartlomiej\@gmail.com]
-      #block[#text(weight: "bold")[GitHub:] #linebreak() github.com/styczen]
-      #block[#text(weight: "bold")[LinkedIn:] #linebreak() linkedin.com/in/bartlomiej-styczen]
-      #block[#text(weight: "bold")[Website:] #linebreak() styczen.github.io]
+      #block[#text(weight: "bold")[Phone:] #linebreak() #link("tel:+48665977950")[+48 665 977 950]]
+      #block[#text(weight: "bold")[Email:] #linebreak() #link("mailto:styczen.bartlomiej@gmail.com")[styczen.bartlomiej\@gmail.com]]
+      #block[#text(weight: "bold")[GitHub:] #linebreak() #link("https://github.com/styczen")[github.com/styczen]]
+      #block[#text(weight: "bold")[LinkedIn:] #linebreak() #link("https://www.linkedin.com/in/bartlomiej-styczen")[linkedin.com/in/bartlomiej-styczen]]
+      #block[#text(weight: "bold")[Website:] #linebreak() #link("https://styczen.github.io")[styczen.github.io]]
     ]
   ]
 
