@@ -83,7 +83,9 @@ jobs:
         with:
           name: cv-pdf
 
-      - run: gh release create "$GITHUB_REF_NAME" cv.pdf --verify-tag --title "CV $GITHUB_REF_NAME"
+      - run: |
+          mv cv.pdf Bartlomiej_Styczen_CV.pdf
+          gh release create "$GITHUB_REF_NAME" Bartlomiej_Styczen_CV.pdf --verify-tag --title "CV $GITHUB_REF_NAME"
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
