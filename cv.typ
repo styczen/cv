@@ -40,7 +40,7 @@
 // About me
 #heading(level: 1)[About Me]
 
-Senior Software Engineer with 8+ years of experience in robotics, simulation and computer vision, working mainly in C++ and Python. Currently developing a simulation platform for testing autonomous driving software, built on O3DE and ROS 2. M.Sc. in Automatics and Robotics, specializing in vision systems and artificial intelligence. In my free time I cycle and travel.
+Senior Software Engineer with 8+ years of experience in robotics, simulation and computer vision, working mainly in C++ and Python. Currently building a simulation platform for testing autonomous mobile robots (AMRs) with O3DE and ROS 2, working directly with the client from requirements through design to implementation. Previously developed vision pipelines for robotic arms and OpenCL-accelerated image processing for automotive.
 
 #v(0.5em)
 
@@ -97,7 +97,7 @@ Senior Software Engineer with 8+ years of experience in robotics, simulation and
   #block(inset: (left: 1em, top: 0.2em))[
     #text(size: 9pt)[
       - Worked directly with the client on requirements, reviewed changes, and designed and implemented solutions.
-      - Developing a simulation platform for validation and testing of autonomous driving software in confined areas, built on O3DE (Open 3D Engine) and ROS 2.
+      - Developing a simulation platform for validation and testing of autonomous mobile robots (AMRs), built on O3DE (Open 3D Engine) and ROS 2.
       - Migrated custom simulation components from Unity to O3DE.
       - Developing configuration, visualization and localization components for the platform.
     ]
